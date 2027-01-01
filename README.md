@@ -58,4 +58,5 @@ git submodule update --init --recursive   # libs/common/bsh、libs/common/reflek
 
 ## 仓库
 
-- GitHub：<https://github.com/xiwen123/WeKit-local>
+- GitHub：<https://github.com/xiwen0115/WeKit-local>
+- Gitee：<https://gitee.com/xiwen-love/WeKit-local>

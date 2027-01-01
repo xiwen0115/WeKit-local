@@ -36,8 +36,10 @@ git submodule update --init --recursive   # libs/common/bsh、libs/common/reflek
 ```
 
 `./x` 是 `cargo xtask` 的别名。**不要直接用 `./gradlew assemble*`**：Gradle 只打包
-`app/src/main/jniLibs/<abi>/` 里已有的 `libwekit_native.so`，编译 native 库是 xtask 的职责，
+`app/src/main/jniLibs/<abi>/` 里已有的 `libwxcache.so`，编译 native 库是 xtask 的职责，
 直接跑 Gradle 会静默用旧的 `.so`。
+
+本仓库只发布源码与文档，不附带编译好的 APK / `.so`。
 
 ## 目录
 
@@ -53,3 +55,7 @@ git submodule update --init --recursive   # libs/common/bsh、libs/common/reflek
   成片移动到 `Download/微信录音/` 后会删除中间文件。
 - 通话录音属于对通信内容的记录。请只在**双方知情并同意**的场景下使用，并遵守所在地法律。
 - 本项目仅用于学习 Xposed / Android 框架层 hook 的实现方式，请勿用于其他用途。
+
+## 仓库
+
+- GitHub：<https://github.com/xiwen123/WeKit-local>
